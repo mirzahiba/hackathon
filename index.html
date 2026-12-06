@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sahulat Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>🔵 Sahulat</h2>
+
+    <nav>
+        <a href="#dashboard">▦ Dashboard</a>
+        <a href="#services">✧ Services</a>
+        <a href="#bookings">♧ Bookings</a>
+        <a href="#wallet">▱ Wallet</a>
+        <a href="#notifications">♧ Notifications</a>
+        <a href="#policies">ⓘ Policies & FAQ</a>
+        <a href="#settings">⚙ Settings</a>
+    </nav>
+
+    <div class="user">
+        <div class="mini-wallet">
+            Sahulat Wallet
+            <h3>PKR 5,000</h3>
+        </div>
+        <h4>NE &nbsp; neha</h4>
+        <p>Customer</p>
+    </div>
+</div>
+
+<main>
+
+<!-- DASHBOARD -->
+<section id="dashboard">
+    <header>
+        <div>
+            <h1>Assalam-o-Alaikum, neha</h1>
+            <p>DHA Phase 6, Karachi · Real-time booking & wallet dashboard</p>
+        </div>
+        <a class="btn" href="#services">+ Book a Service</a>
+    </header>
+
+    <div class="stats">
+        <div class="card">
+            <h1>▱ PKR 5,000</h1>
+            <p>Sahulat Wallet</p>
+        </div>
+        <div class="card">
+            <h1>◷ 0</h1>
+            <p>Active Bookings</p>
+        </div>
+        <div class="card">
+            <h1>✓ 0</h1>
+            <p>Completed Visits</p>
+        </div>
+        <div class="card">
+            <h1>✧ 1+</h1>
+            <p>Verified Top Services</p>
+        </div>
+    </div>
+
+    <div class="dashboard-content">
+        <div class="card">
+            <h3>My Recent Bookings</h3>
+            <p>You have not booked any services yet.</p>
+            <a class="btn" href="#services">Browse Verified Services</a>
+        </div>
+
+        <div class="card">
+            <h3>Top Verified Specialists</h3>
+            <h4>♧ SIT</h4>
+            <h3>Online Teaching</h3>
+            <p>Gulshan-e-Iqbal · ★ 0.0 · PKR 2,000</p>
+        </div>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+    <header>
+        <div>
+            <h1>Service Marketplace</h1>
+            <p>Explore verified Pakistani household, health, errands, and tutoring specialists</p>
+        </div>
+    </header>
+
+    <div class="card filters">
+        <div class="filter-row">
+            <input type="search" placeholder="Search AC repair, physiotherapy, tutoring...">
+            <select>
+                <option>All Areas</option>
+                <option>DHA Phase 6</option>
+                <option>Gulshan-e-Iqbal</option>
+            </select>
+            <select>
+                <option>Most Popular</option>
+                <option>Price Low to High</option>
+            </select>
+            <label><input type="checkbox"> Verified Only</label>
+        </div>
+
+        <div class="categories">
+            <button>All</button>
+            <button>Home Services</button>
+            <button>Health & Wellness</button>
+            <button>Bills & Errands</button>
+            <button>Tutoring</button>
+        </div>
+    </div>
+
+    <div class="card service-card">
+        <div class="service-top">
+            <span>Tutoring</span>
+            <span class="verified">♧ Verified Provider</span>
+        </div>
+
+        <h2>Online Teaching</h2>
+        <p>my teaching service</p>
+
+        <div class="details">
+            <span>♧ Gulshan-e-Iqbal, Karachi</span>
+            <span>◷ 60 min</span>
+            <span>★ New (0)</span>
+        </div>
+
+        <div class="price">
+            <div>
+                <p>SIT</p>
+                <h3>PKR 2,000</h3>
+            </div>
+            <a href="#bookings" class="btn">Book Now</a>
+        </div>
+    </div>
+</section>
+
+<!-- BOOKINGS -->
+<section id="bookings">
+    <header>
+        <div>
+            <h1>Bookings & Tracking</h1>
+            <p>Live Socket.IO status updates, immutable status history, and Sahulat Wallet payments</p>
+        </div>
+        <a href="#services" class="btn">+ New Booking</a>
+    </header>
+
+    <div class="card filters">
+        <div class="filter-row">
+            <input type="search" placeholder="Search tracking ID (SH-2026-...), service, or area...">
+            <select>
+                <option>All Areas</option>
+                <option>DHA Phase 6</option>
+                <option>Gulshan-e-Iqbal</option>
+            </select>
+        </div>
+
+        <div class="categories">
+            <button>All</button>
+            <button>Requested</button>
+            <button>Accepted</button>
+            <button>On the way</button>
+            <button>In Progress</button>
+            <button>Completed</button>
+            <button>Cancelled</button>
+        </div>
+    </div>
+
+    <div class="card empty">
+        <h3>No bookings found</h3>
+        <p>Adjust your filters or book a new service from the marketplace.</p>
+    </div>
+</section>
+
+<!-- WALLET -->
+<section id="wallet">
+    <header>
+        <div>
+            <h1>Sahulat Wallet</h1>
+            <p>Simulated instant wallet balance with idempotent booking checkout and transaction receipts</p>
+        </div>
+    </header>
+
+    <div class="wallet-layout">
+        <div class="card">
+            <p>Available Balance</p>
+            <h1>▱ PKR 5,000</h1>
+
+            <hr>
+
+            <h3>Simulated Top-Up (PKR)</h3>
+
+            <div class="amounts">
+                <button>+1,000</button>
+                <button>+2,500</button>
+                <button>+5,000</button>
+                <button>+10,000</button>
+            </div>
+
+            <div class="add-funds">
+                <input type="number" value="2500">
+                <button class="btn">⊕ Add Funds</button>
+            </div>
+        </div>
+
+        <div class="card ledger">
+            <h3>Transaction Ledger</h3>
+            <p>No wallet transactions recorded yet.</p>
+        </div>
+    </div>
+</section>
+
+<section id="notifications">
+    <header><h1>Notifications</h1></header>
+    <div class="card empty"><h3>No new notifications</h3></div>
+</section>
+
+<section id="policies">
+    <header><h1>Policies & FAQ</h1></header>
+    <div class="card empty"><h3>Policies & Frequently Asked Questions</h3></div>
+</section>
+
+<section id="settings">
+    <header><h1>Settings</h1></header>
+    <div class="card empty"><h3>Account Settings</h3></div>
+</section>
+
+</main>
+</body>
+</html>
